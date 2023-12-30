@@ -1,0 +1,1 @@
+Current releases are of "Gamma" quality, meaning that they are ready for production but may still contain some non-browser-crashing bugs. Beta software has been somewhat tested but still contains known bugs. Alpha software may contain many bugs and be somewhat unstable. Pre-Alpha software may contain many bugs and be very unstable. 
