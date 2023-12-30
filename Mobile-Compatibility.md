@@ -1,0 +1,1 @@
+Currently somewhat works when sideloaded into [SmartCookieWebPreview](https://github.com/CookieJarApps/SmartCookieWeb-Preview/releases/tag/23.0)
