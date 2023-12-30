@@ -1,0 +1,1 @@
+A feature under active development which allows UltimaDark to darken images - it currently has partial functionality which may include some bugs. 
