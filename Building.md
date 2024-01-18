@@ -26,3 +26,8 @@ The zipped repository has to be uploaded to Mozilla Add-ons (https://addons.mozi
 The uploaded package undergoes a quick review by Mozilla to ensure compliance with their guidelines and standards.
 
 This streamlined process ensures that UltimaDark is easily accessible to users on Mozilla Addons store, and any updates or changes can be efficiently managed through the GitHub repository.
+
+
+## Build script for GitHub Actions
+
+[main.yml](https://github.com/ThomazPom/Moz-Ext-UltimaDark/blob/nightly/.github/workflows/main.yml)
