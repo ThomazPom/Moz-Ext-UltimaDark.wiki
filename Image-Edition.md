@@ -1,1 +1,1 @@
-A feature currently being rewritten which allows UltimaDark to darken images - it currently has partial functionality which may include some bugs. 
+A feature under active development which allows UltimaDark to darken bright images intelligently - it currently has partial functionality which may include some bugs. 
